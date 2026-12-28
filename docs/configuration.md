@@ -39,7 +39,7 @@ The PyPI name must canonically match project.name. Other registry identities are
 because cross-ecosystem distribution names can differ.
 
 Each example has package-local `source` and `test` paths, plus either an `expected_stdout` fixture or explicit `expected_exit_code = 0`. Optional
-language defaults to python; timeout defaults to 30 seconds and is limited to 1ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“300.
+language defaults to python; timeout defaults to 30 seconds and is limited to 1 to 300 seconds.
 Source rendering supports fenced code labels; installed execution supports Python only.
 An expected stdout file may be empty when the example returns values without printing.
 Checking that a referenced test exists is not a claim that the test has executed.
