@@ -250,6 +250,12 @@ def discover(root: Path, all_packages: bool = False) -> list[Path]:
             )
         except (OSError, ValueError) as error:
             raise ConfigurationError(f"cannot read inventory settings: {error}") from error
+        if not isinstance(exclusions, list) or not all(
+            isinstance(item, str) and item for item in exclusions
+        ):
+            raise ConfigurationError(
+                'inventory setting "exclude" must be an array of nonempty strings'
+            )
     found = []
     ignored = {".git", ".venv", "venv", "node_modules", "dist", "build", "__pycache__"}
     for current, dirs, names in os.walk(root, followlinks=False):
