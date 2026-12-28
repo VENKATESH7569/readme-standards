@@ -19,7 +19,7 @@ in 0.1; they fail rather than being assigned an invented value.
 | --- | --- | --- |
 | policy | Yes | `package-guide-v1` or `workspace-guide-v1` |
 | readme | No | Defaults to README.md |
-| brand | Yes | Key in the shared brand catalog |
+| brand | Yes | Key in the shared [brand catalog](branding.md#brand-badge-colors), including optional badge colors |
 | brand_catalog | Yes | TOML catalog path, relative to the package manifest; may point above package directory |
 | repository | Yes | HTTPS github.com/owner/repository URL |
 | ref | Yes | Source branch, tag, or commit used in generated links |
@@ -151,7 +151,7 @@ Reviewed exclude patterns are needed for non-distributable fixtures and retired 
 ## Installation
 
 ```bash
-uv add --dev "readme-standards==0.2.0"
+uv add --dev "readme-standards==0.3.0"
 ```
 
 Commit the resulting dependency lock. For source development, use an explicit Git revision
